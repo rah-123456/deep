@@ -1,0 +1,33 @@
+.header-logo-btn{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header-icon {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.header-logo-btn nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: 550;
+    margin-left: 20px
+}
+.header-logo-btn nav a:hover{
+    color: #e14912;
+    transition: 0.2s ease, transform 0.2s ease;
+}
+button:hover{
+    color: #e14912;
+}
+.header-icon svg {
+  cursor: pointer;
+  transition: stroke 0.2s ease, transform 0.2s ease;
+}
+
+.header-icon svg:hover {
+  stroke: #ff5a36;
+  transform: scale(1.1);
+}

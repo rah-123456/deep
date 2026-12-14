@@ -1,0 +1,32 @@
+.quote-block{
+    position: absolute;
+    top: 87%;
+
+}
+.quote-mark {
+  display: block;
+  width: 28px; /* enlarges the base size (adjust to taste) */
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
+  transform: rotate(-180deg) scale(1.2); /* rotate + extra scale if needed */
+  transform-origin: center;
+  filter: brightness(0) saturate(100%); /* turns non-transparent pixels solid black */
+}
+
+.flower{
+    position: absolute;
+    top: 100%;
+    left: 45%;
+}
+.quote-text{
+    position: relative;
+    width: 50%;
+    font-size: x-large;
+}
+.flower button{
+    border: none;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(35, 35, 35);
+}
